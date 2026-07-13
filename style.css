@@ -1,0 +1,291 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap");
+
+:root {
+    --bg-page: #f4f4f5;
+    --bg-main: #ffffff;
+    --bg-sidebar: #e4e4e7;
+    --accent: #1d5c77;
+    --accent-text: #ffffff;
+    --text-main: #18181b;
+    --text-muted: #52525b;
+  
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-page);
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-main);
+  padding: 20px 0;
+}
+
+.resume {
+  width: 100%;
+  max-width: 1000px;
+  background: var(--bg-main);
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* LEFT SIDEBAR */
+.base {
+  width: 35%;
+  background: var(--bg-sidebar);
+  padding: 30px 20px;
+}
+
+.profile {
+  background: var(--accent);
+  padding: 30px 15px 20px;
+  margin: -30px -20px 30px -20px;
+  text-align: center;
+  color: var(--accent-text);
+}
+
+.profile .photo i {
+  font-size: 70px;
+  color: var(--accent-text);
+  margin-bottom: 10px;
+}
+
+.profile .name {
+  font-size: 1.6em;
+  font-weight: 700;
+}
+
+.profile .job {
+  font-size: 1em;
+  margin-top: 5px;
+  font-weight: 600;
+  color: var(--accent-text);
+  opacity: 0.9;
+}
+
+.profile .job small {
+  font-size: 0.8em;
+  font-weight: 400;
+}
+
+.about, .contact, .follow {
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: var(--accent);
+  font-size: 1.2em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--text-muted);
+  padding-bottom: 5px;
+}
+
+.about p {
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.contact div {
+  margin-bottom: 12px;
+}
+
+.contact a {
+  color: var(--text-main);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-size: 0.9em;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: var(--accent);
+}
+
+.contact i {
+  color: var(--accent);
+  width: 25px;
+  font-size: 1.2em;
+  margin-right: 10px;
+}
+
+.follow .box {
+  display: flex;
+  gap: 15px;
+}
+
+.follow a i {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-radius: 50%;
+  line-height: 40px;
+  text-align: center;
+  font-size: 1.2em;
+  transition: 0.3s;
+}
+
+.follow a:hover i {
+  background: var(--text-main);
+  color: var(--bg-page);
+  transform: scale(1.1);
+}
+
+/* RIGHT CONTENT */
+.func {
+  width: 65%;
+  padding: 30px;
+  background: var(--bg-main);
+}
+
+.func h3 i {
+  color: var(--accent-text);
+  background: var(--accent);
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  margin-right: 10px;
+  font-size: 0.8em;
+}
+
+.work, .edu, .skills-prog, .interests {
+  margin-bottom: 30px;
+}
+
+ul {
+  list-style: none;
+}
+
+.work ul li, .edu ul li {
+  position: relative;
+  margin-left: 15px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  border-left: 2px solid var(--accent);
+}
+
+.work ul li::before, .edu ul li::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border-radius: 50%;
+  left: -6px;
+  top: 5px;
+}
+
+.work span, .edu span {
+  font-weight: 600;
+  font-size: 1.05em;
+  color: var(--text-main);
+  display: block;
+}
+
+.work small, .edu small {
+  display: block;
+  color: var(--accent);
+  font-size: 0.85em;
+  margin-bottom: 5px;
+}
+
+.work .desc {
+  font-size: 0.88em;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin-top: 5px;
+}
+
+/* PROGRESS BARS */
+.skills-prog ul li {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.skills-prog span {
+  width: 45%;
+  font-size: 0.9em;
+  color: var(--text-main);
+}
+
+.skills-bar {
+  width: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.skills-bar .bar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 1s ease-in-out;
+}
+
+/* INTERESTS & FOCUS */
+.interests-items {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.interests-items .item {
+  background: var(--bg-sidebar);
+  padding: 15px 10px;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+  min-width: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.interests-items i {
+  font-size: 2em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.interests-items span {
+  font-size: 0.85em;
+  font-weight: 600;
+  display: block;
+  color: var(--text-main);
+}
+
+.interests-items small {
+  color: var(--text-muted);
+  font-size: 0.8em;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .base, .func {
+    width: 100%;
+  }
+  .skills-prog ul li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .skills-prog span, .skills-bar {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+}
